@@ -1,0 +1,617 @@
+nohup: ignoring input
+ * Serving Flask app 'server'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 811-863-544
+127.0.0.1 - - [27/Sep/2025 04:49:59] "GET /status/health HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:50:06] "GET /status/health HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:50:06] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:50:06] "POST /process_reel HTTP/1.1" 200 -
+WARNING: [Instagram] test123: Instagram API is not granting access
+127.0.0.1 - - [27/Sep/2025 04:50:07] "POST /process_reel HTTP/1.1" 200 -
+ERROR: [Instagram] test123: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+ * Detected change in '/home/srutan/NEWFOLDERRRR/Aiden/server.py', reloading
+[INFO] Starting download for: https://www.instagram.com/reel/test123/
+[INFO] URL already being processed: https://www.instagram.com/reel/test123/ (process_id: 1758928806705)
+[INFO] URL already being processed: https://www.instagram.com/reel/test123/ (process_id: 1758928806705)
+[ERROR] Pipeline failed for 1758928806705: ERROR: [Instagram] test123: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+[INFO] Finished processing 1758928806705, removed from active URLs
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 811-863-544
+127.0.0.1 - - [27/Sep/2025 04:52:52] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:52:54] "GET /status/1758928972955 HTTP/1.1" 200 -
+[download]   0.3% of  397.97KiB at   77.98KiB/s ETA 00:05[INFO] Starting download for: https://www.instagram.com/reels/DPA9iadDB0U/
+[INFO] Video title: Video by beeneons
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758928972955_Video by beeneons.mp3
+[download]   0.8% of  397.97KiB at  179.32KiB/s ETA 00:02[download]   1.8% of  397.97KiB at  348.03KiB/s ETA 00:01127.0.0.1 - - [27/Sep/2025 04:52:56] "GET /status/1758928972955 HTTP/1.1" 200 -
+[download]   3.8% of  397.97KiB at  288.79KiB/s ETA 00:01[download]   7.8% of  397.97KiB at   86.06KiB/s ETA 00:04[download]  15.8% of  397.97KiB at   91.19KiB/s ETA 00:03[download]  31.9% of  397.97KiB at  109.96KiB/s ETA 00:02127.0.0.1 - - [27/Sep/2025 04:52:58] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:00] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:02] "GET /status/1758928972955 HTTP/1.1" 200 -
+[download]  64.1% of  397.97KiB at   32.90KiB/s ETA 00:04127.0.0.1 - - [27/Sep/2025 04:53:04] "GET /status/1758928972955 HTTP/1.1" 200 -
+[download]  80.2% of  397.97KiB at   32.87KiB/s ETA 00:02127.0.0.1 - - [27/Sep/2025 04:53:06] "GET /status/1758928972955 HTTP/1.1" 200 -
+[download]  88.4% of  397.97KiB at   30.69KiB/s ETA 00:01[download]  93.1% of  397.97KiB at   31.45KiB/s ETA 00:00127.0.0.1 - - [27/Sep/2025 04:53:08] "GET /status/1758928972955 HTTP/1.1" 200 -
+[download] 100.0% of  397.97KiB at   32.98KiB/s ETA 00:00[download] 100% of  397.97KiB in 00:00:12 at 31.26KiB/s                                                         127.0.0.1 - - [27/Sep/2025 04:53:10] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:12] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:14] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:16] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:18] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:20] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:22] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:24] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:26] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:28] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:30] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:32] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:34] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:36] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:38] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:40] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:42] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:44] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:46] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:53:48] "GET /status/1758928972955 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:54:28] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:54:30] "GET /status/1758929068938 HTTP/1.1" 200 -
+[download]   0.6% of  170.70KiB at  393.09KiB/s ETA 00:00[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758928972955_Video by beeneons.mp3 (1287874 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758928972955_Video by beeneons.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758928972955_Video by beeneons.mp3
+[INFO] Loading Whisper model...
+[INFO] Transcribing audio file (1287874 bytes)...
+[INFO] Transcription completed: 617 characters
+[INFO] Transcript preview: Everybody wants an iPhone, but we need to make it more affordable. And we know this because we go out and talk to people who didn't buy iPhones. And the number one reason by far they all want one is t...
+[INFO] Transcription completed: Everybody wants an iPhone, but we need to make it more affordable. And we know this because we go ou...
+[INFO] Starting product analysis for: Video by beeneons...
+[INFO] Product analysis completed: ['iphone', 'iphone 3g']
+[INFO] Cleaned up: 1758928972955_Video by beeneons.mp3
+[INFO] Finished processing 1758928972955, removed from active URLs
+[INFO] Starting download for: https://www.instagram.com/reels/DOLfZs3jAXI/
+[INFO] Video title: Video by chanchal_111_h
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929068938_Video by chanchal_111_h.mp3
+[download]   1.8% of  170.70KiB at  627.42KiB/s ETA 00:00[download]   4.1% of  170.70KiB at  598.95KiB/s ETA 00:00[download]   8.8% of  170.70KiB at  353.68KiB/s ETA 00:00[download]  18.2% of  170.70KiB at  505.34KiB/s ETA 00:00[download]  36.9% of  170.70KiB at  540.06KiB/s ETA 00:00[download]  74.4% of  170.70KiB at  773.94KiB/s ETA 00:00[download] 100.0% of  170.70KiB at  943.67KiB/s ETA 00:00[download] 100% of  170.70KiB in 00:00:00 at 448.93KiB/s                                                         127.0.0.1 - - [27/Sep/2025 04:54:32] "GET /status/1758929068938 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:54:34] "GET /status/1758929068938 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:54:36] "GET /status/1758929068938 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:54:43] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:54:45] "GET /status/1758929083967 HTTP/1.1" 200 -
+[download]   0.4% of  256.56KiB at  Unknown B/s ETA Unknown[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929068938_Video by chanchal_111_h.mp3 (543071 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929068938_Video by chanchal_111_h.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929068938_Video by chanchal_111_h.mp3
+[INFO] Loading Whisper model...
+[INFO] Transcribing audio file (543071 bytes)...
+[INFO] Transcription completed: 11 characters
+[INFO] Transcript preview: 噗 Ah Oh Wow...
+[INFO] Transcription completed: 噗 Ah Oh Wow...
+[INFO] Starting product analysis for: Video by chanchal_111_h...
+[INFO] Product analysis completed: []
+[INFO] Cleaned up: 1758929068938_Video by chanchal_111_h.mp3
+[INFO] Finished processing 1758929068938, removed from active URLs
+[INFO] Starting download for: https://www.instagram.com/reels/DN_QrHijgD5/
+[INFO] Video title: Video by vermaxtv
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929083967_Video by vermaxtv.mp3
+[download]   1.2% of  256.56KiB at   88.49KiB/s ETA 00:02  [download]   2.7% of  256.56KiB at  107.28KiB/s ETA 00:02[download]   5.8% of  256.56KiB at   93.17KiB/s ETA 00:02[download]  12.1% of  256.56KiB at  117.42KiB/s ETA 00:01[download]  24.6% of  256.56KiB at  150.11KiB/s ETA 00:01[download]  49.5% of  256.56KiB at  216.20KiB/s ETA 00:00127.0.0.1 - - [27/Sep/2025 04:54:47] "GET /status/1758929083967 HTTP/1.1" 200 -
+[download]  99.4% of  256.56KiB at  288.71KiB/s ETA 00:00[download] 100.0% of  256.56KiB at  290.32KiB/s ETA 00:00[download] 100% of  256.56KiB in 00:00:01 at 205.01KiB/s                                                         127.0.0.1 - - [27/Sep/2025 04:54:49] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:54:51] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:54:53] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:54:55] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:54:57] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:54:59] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:01] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:03] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:05] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:07] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:09] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:11] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:13] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:15] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:17] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:19] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:21] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:23] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:25] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:27] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:29] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:31] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:33] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:35] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:37] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:39] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:41] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:43] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:45] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:47] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:49] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:55:51] "GET /status/1758929083967 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:58:24] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:58:26] "POST /process_reel HTTP/1.1" 200 -
+[download]   0.6% of  167.73KiB at  Unknown B/s ETA Unknown[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929083967_Video by vermaxtv.mp3 (862991 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929083967_Video by vermaxtv.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929083967_Video by vermaxtv.mp3
+[INFO] Loading Whisper model...
+[INFO] Transcribing audio file (862991 bytes)...
+[INFO] Transcription completed: 485 characters
+[INFO] Transcript preview: Gaming laptop vs M4 MacBook Pro. They both cost me $1,700 but the specs on them are completely different. Inside the gaming laptop it has a Core i9 RTX 4070 and 16GB of RAM. It also has a 240Hz displa...
+[INFO] Transcription completed: Gaming laptop vs M4 MacBook Pro. They both cost me $1,700 but the specs on them are completely diffe...
+[INFO] Starting product analysis for: Video by vermaxtv...
+[INFO] Product analysis completed: ['macbook pro', 'core i9', 'rtx 4070']
+[INFO] Cleaned up: 1758929083967_Video by vermaxtv.mp3
+[INFO] Finished processing 1758929083967, removed from active URLs
+[INFO] Starting download for: https://www.instagram.com/reels/DJ-pT3SzM7d/
+[INFO] Video title: Video by mrknowwn
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929304937_Video by mrknowwn.mp3
+[INFO] Starting download for: https://www.instagram.com/reels/DK8qcu2zdO8/
+[download]   1.8% of  167.73KiB at  840.94KiB/s ETA 00:00  [download]   4.2% of  167.73KiB at    1.69MiB/s ETA 00:00[download]   8.9% of  167.73KiB at  242.78KiB/s ETA 00:00[download]  18.5% of  167.73KiB at  405.39KiB/s ETA 00:00[download]  37.6% of  167.73KiB at  491.41KiB/s ETA 00:00[download]  75.7% of  167.73KiB at  679.64KiB/s ETA 00:00[download] 100.0% of  167.73KiB at  791.22KiB/s ETA 00:00[download] 100% of  167.73KiB in 00:00:00 at 429.80KiB/s                                                         127.0.0.1 - - [27/Sep/2025 04:58:27] "POST /process_reel HTTP/1.1" 200 -
+[download]   0.8% of  127.89KiB at  Unknown B/s ETA Unknown[INFO] Starting download for: https://www.instagram.com/reels/DOI3JC4EgUw/
+[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929304937_Video by mrknowwn.mp3 (442133 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929304937_Video by mrknowwn.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929304937_Video by mrknowwn.mp3
+[INFO] Loading Whisper model...
+[INFO] Video title: Video by kandyislive
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929306937_Video by kandyislive.mp3
+[INFO] Transcribing audio file (442133 bytes)...
+[INFO] Transcription completed: 106 characters
+[INFO] Transcript preview: Let's check why Samsung has 24 FE when the gold is empty. 10, 10, 10, 10, 10, 10, 10, face it down by you....
+[INFO] Transcription completed: Let's check why Samsung has 24 FE when the gold is empty. 10, 10, 10, 10, 10, 10, 10, face it down b...
+[INFO] Starting product analysis for: Video by mrknowwn...
+[INFO] Video title: Video by gyaan_spread
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929307936_Video by gyaan_spread.mp3
+[download]   2.3% of  127.89KiB at    1.25MiB/s ETA 00:00  [download]   5.5% of  127.89KiB at  335.96KiB/s ETA 00:00[download]  11.7% of  127.89KiB at  299.23KiB/s ETA 00:00[download]  24.2% of  127.89KiB at  467.46KiB/s ETA 00:00[download]  49.3% of  127.89KiB at  507.48KiB/s ETA 00:00[download]  99.3% of  127.89KiB at  727.31KiB/s ETA 00:00[download] 100.0% of  127.89KiB at  729.99KiB/s ETA 00:00[download] 100% of  127.89KiB in 00:00:00 at 336.47KiB/s                                                         127.0.0.1 - - [27/Sep/2025 04:58:29] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:58:29] "GET /status/1758929307936 HTTP/1.1" 200 -
+[download]   0.3% of  344.39KiB at  Unknown B/s ETA Unknown[INFO] Starting download for: https://www.instagram.com/reels/DPE7zNBE4bV/
+[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929306937_Video by kandyislive.mp3 (465330 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929306937_Video by kandyislive.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929306937_Video by kandyislive.mp3
+[INFO] Loading Whisper model...
+[download]   0.9% of  344.39KiB at    2.11MiB/s ETA 00:00  [download]   2.0% of  344.39KiB at    2.98MiB/s ETA 00:00[download]   4.4% of  344.39KiB at  499.88KiB/s ETA 00:00[download]   9.0% of  344.39KiB at  633.46KiB/s ETA 00:00[download]  18.3% of  344.39KiB at  707.96KiB/s ETA 00:00[download]  36.9% of  344.39KiB at  813.29KiB/s ETA 00:00[download]  74.0% of  344.39KiB at  888.81KiB/s ETA 00:00[download] 100.0% of  344.39KiB at  805.01KiB/s ETA 00:00[INFO] Transcribing audio file (465330 bytes)...
+[download] 100% of  344.39KiB in 00:00:00 at 616.88KiB/s                                                         127.0.0.1 - - [27/Sep/2025 04:58:31] "GET /status/1758929309937 HTTP/1.1" 200 -
+[download]   2.9% of   34.62KiB at  Unknown B/s ETA Unknown[INFO] Video title: Video by vasav.says
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929309937_Video by vasav.says.mp3
+[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929307936_Video by gyaan_spread.mp3 (1204491 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929307936_Video by gyaan_spread.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929307936_Video by gyaan_spread.mp3
+[INFO] Loading Whisper model...
+[INFO] Transcription completed: 253 characters
+[INFO] Transcript preview: بابا رازم نے بیبیل کو جوینگل لیا ہے بیبیل کی ٹی میں سدنی سکسرس کر کے تو سٹیم کو his بنڈر ہے جوینگل لیا اور سدنی سکسرس کا Instagram میں پوش کیا تھا باتائز بنڈے کے لئے بابا رازم ایزا سکسر میں ایتا کم پل...
+[INFO] Transcription completed: بابا رازم نے بیبیل کو جوینگل لیا ہے بیبیل کی ٹی میں سدنی سکسرس کر کے تو سٹیم کو his بنڈر ہے جوینگل ل...
+[INFO] Starting product analysis for: Video by kandyislive...
+[INFO] Transcribing audio file (1204491 bytes)...
+[download]   8.7% of   34.62KiB at    1.30MiB/s ETA 00:00  [download]  20.2% of   34.62KiB at    1.03MiB/s ETA 00:00[download]  43.3% of   34.62KiB at  447.05KiB/s ETA 00:00[download]  89.5% of   34.62KiB at  472.40KiB/s ETA 00:00[download] 100.0% of   34.62KiB at  524.48KiB/s ETA 00:00[download] 100% of   34.62KiB in 00:00:00 at 148.10KiB/s                                                         127.0.0.1 - - [27/Sep/2025 04:58:32] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:58:34] "GET /status/1758929312934 HTTP/1.1" 200 -
+[download]   0.2% of  565.44KiB at  Unknown B/s ETA Unknown[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929309937_Video by vasav.says.mp3 (141830 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929309937_Video by vasav.says.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929309937_Video by vasav.says.mp3
+[INFO] Loading Whisper model...
+[INFO] Starting download for: https://www.instagram.com/reels/DO3Kz1eiVWv/
+[INFO] Transcribing audio file (141830 bytes)...
+[INFO] Transcription completed: 56 characters
+[INFO] Transcript preview: अप्रे कि बिद्टिपनी करना पी अमारे स्दर के निचे की बात है?...
+[INFO] Transcription completed: अप्रे कि बिद्टिपनी करना पी अमारे स्दर के निचे की बात है?...
+[INFO] Starting product analysis for: Video by vasav.says...
+[INFO] Video title: Video by not_tech_official
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929312934_Video by not_tech_official.mp3
+[INFO] Transcription completed: 981 characters
+[INFO] Transcript preview: Hello friends, today we will tell you how to create your aura from LKG class. Friends, we have seen that all the teachers and students are calling each other to write down 5 counting points. So friend...
+[INFO] Transcription completed: Hello friends, today we will tell you how to create your aura from LKG class. Friends, we have seen ...
+[INFO] Starting product analysis for: Video by gyaan_spread...
+[download]   0.5% of  565.44KiB at   85.32KiB/s ETA 00:06  [download]   1.2% of  565.44KiB at  180.73KiB/s ETA 00:03[download]   2.7% of  565.44KiB at   98.67KiB/s ETA 00:05[download]   5.5% of  565.44KiB at  137.61KiB/s ETA 00:03[download]  11.1% of  565.44KiB at  174.16KiB/s ETA 00:02[download]  22.5% of  565.44KiB at  249.36KiB/s ETA 00:01[download]  45.1% of  565.44KiB at  406.07KiB/s ETA 00:00127.0.0.1 - - [27/Sep/2025 04:58:36] "GET /status/1758929312934 HTTP/1.1" 200 -
+[download]  90.4% of  565.44KiB at  566.66KiB/s ETA 00:00[download] 100.0% of  565.44KiB at  617.37KiB/s ETA 00:00[download] 100% of  565.44KiB in 00:00:01 at 428.19KiB/s                                                         127.0.0.1 - - [27/Sep/2025 04:58:38] "GET /status/1758929312934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:58:40] "GET /status/1758929312934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:58:42] "GET /status/1758929312934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:58:44] "GET /status/1758929312934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:58:46] "GET /status/1758929312934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:58:48] "GET /status/1758929312934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:58:50] "GET /status/1758929312934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:58:52] "GET /status/1758929312934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:58:54] "GET /status/1758929312934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:58:56] "GET /status/1758929312934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:58:58] "GET /status/1758929312934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:00] "GET /status/1758929312934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:18] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:20] "POST /process_reel HTTP/1.1" 200 -
+[download]   2.9% of   34.62KiB at  Unknown B/s ETA Unknown[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929312934_Video by not_tech_official.mp3 (1929743 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929312934_Video by not_tech_official.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929312934_Video by not_tech_official.mp3
+[INFO] Loading Whisper model...
+[INFO] Transcribing audio file (1929743 bytes)...
+[INFO] Transcription completed: 1591 characters
+[INFO] Transcript preview: Here's why you will end up buying this phone. See, I tell you the features, you guessed the price. First of all, this comes with almost flagship build quality. You get aluminum frames, the phone has a...
+[INFO] Transcription completed: Here's why you will end up buying this phone. See, I tell you the features, you guessed the price. F...
+[INFO] Starting product analysis for: Video by not_tech_official...
+[INFO] Product analysis completed: ['samsung']
+[INFO] Cleaned up: 1758929304937_Video by mrknowwn.mp3
+[INFO] Finished processing 1758929304937, removed from active URLs
+[Warning] Failed to fetch detailed info for 11737454730070859633: 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_product&product_id=11737454730070859633&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[Error] SerpApi failed for 'here is a python list representing the explicitly mentioned products:
+
+```python
+products = 
+```': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=here+is+a+python+list+representing+the+explicitly+mentioned+products%3A%0A%0A%60%60%60python%0Aproducts+%3D+%0A%60%60%60&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[INFO] Product analysis completed: ['no products are explicitly mentioned in the provided transcript. however', 'to follow your request', 'here is a python list representing the explicitly mentioned products:\n\n```python\nproducts = \n```']
+[INFO] Cleaned up: 1758929307936_Video by gyaan_spread.mp3
+[INFO] Finished processing 1758929307936, removed from active URLs
+[INFO] Product analysis completed: ['explicitly mentioned products: \n* corning gorilla glass victus \n* galaxy a']
+[INFO] Cleaned up: 1758929312934_Video by not_tech_official.mp3
+[INFO] Finished processing 1758929312934, removed from active URLs
+[INFO] Product analysis completed: ['there are no explicitly mentioned products in the text. therefore', 'the list of products is:']
+[INFO] Cleaned up: 1758929309937_Video by vasav.says.mp3
+[INFO] Finished processing 1758929309937, removed from active URLs
+[INFO] Product analysis completed: ['instagram', 'twitter']
+[INFO] Cleaned up: 1758929306937_Video by kandyislive.mp3
+[INFO] Finished processing 1758929306937, removed from active URLs
+[INFO] Starting download for: https://www.instagram.com/reels/DPE7zNBE4bV/
+[INFO] Video title: Video by vasav.says
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929358935_Video by vasav.says.mp3
+[INFO] Starting download for: https://www.instagram.com/reels/DO3Kz1eiVWv/
+[download]   8.7% of   34.62KiB at  912.47KiB/s ETA 00:00  [download]  20.2% of   34.62KiB at    1.17MiB/s ETA 00:00[download]  43.3% of   34.62KiB at  365.85KiB/s ETA 00:00[download]  89.5% of   34.62KiB at  445.80KiB/s ETA 00:00[download] 100.0% of   34.62KiB at  492.90KiB/s ETA 00:00[download] 100% of   34.62KiB in 00:00:00 at 156.04KiB/s                                                         [download]   0.2% of  565.44KiB at  Unknown B/s ETA Unknown[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929358935_Video by vasav.says.mp3 (141830 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929358935_Video by vasav.says.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929358935_Video by vasav.says.mp3
+[INFO] Loading Whisper model...
+[INFO] Video title: Video by not_tech_official
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929360934_Video by not_tech_official.mp3
+[INFO] Transcribing audio file (141830 bytes)...
+[INFO] Transcription completed: 56 characters
+[INFO] Transcript preview: अप्रे कि बिद्टिपनी करना पी अमारे स्दर के निचे की बात है?...
+[INFO] Transcription completed: अप्रे कि बिद्टिपनी करना पी अमारे स्दर के निचे की बात है?...
+[INFO] Starting product analysis for: Video by vasav.says...
+[INFO] Product analysis completed: []
+[INFO] Cleaned up: 1758929358935_Video by vasav.says.mp3
+[INFO] Finished processing 1758929358935, removed from active URLs
+[download]   0.5% of  565.44KiB at  Unknown B/s ETA Unknown[download]   1.2% of  565.44KiB at  Unknown B/s ETA Unknown127.0.0.1 - - [27/Sep/2025 04:59:23] "GET /status/1758929360934 HTTP/1.1" 200 -
+[download]   2.7% of  565.44KiB at  253.43KiB/s ETA 00:02  [download]   5.5% of  565.44KiB at  344.30KiB/s ETA 00:01[download]  11.1% of  565.44KiB at  414.14KiB/s ETA 00:01[download]  22.5% of  565.44KiB at  614.74KiB/s ETA 00:00[download]  45.1% of  565.44KiB at  759.39KiB/s ETA 00:00[download]  90.4% of  565.44KiB at  917.70KiB/s ETA 00:00[download] 100.0% of  565.44KiB at  942.36KiB/s ETA 00:00[download] 100% of  565.44KiB in 00:00:00 at 613.25KiB/s                                                         127.0.0.1 - - [27/Sep/2025 04:59:25] "GET /status/1758929360934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:27] "GET /status/1758929360934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:29] "GET /status/1758929360934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:31] "GET /status/1758929360934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:33] "GET /status/1758929360934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:35] "GET /status/1758929360934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:37] "GET /status/1758929360934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:43] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:45] "GET /status/1758929383977 HTTP/1.1" 200 -
+[download]   1.7% of   59.51KiB at  Unknown B/s ETA Unknown[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929360934_Video by not_tech_official.mp3 (1929743 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929360934_Video by not_tech_official.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929360934_Video by not_tech_official.mp3
+[INFO] Loading Whisper model...
+[INFO] Transcribing audio file (1929743 bytes)...
+[INFO] Transcription completed: 1591 characters
+[INFO] Transcript preview: Here's why you will end up buying this phone. See, I tell you the features, you guessed the price. First of all, this comes with almost flagship build quality. You get aluminum frames, the phone has a...
+[INFO] Transcription completed: Here's why you will end up buying this phone. See, I tell you the features, you guessed the price. F...
+[INFO] Starting product analysis for: Video by not_tech_official...
+[Error] SerpApi failed for 'here is the list of explicitly mentioned products:
+
+* corning gorilla glass victus
+* galaxy a 
+
+note: the phone being reviewed is not explicitly mentioned by name': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=here+is+the+list+of+explicitly+mentioned+products%3A%0A%0A%2A+corning+gorilla+glass+victus%0A%2A+galaxy+a+%0A%0Anote%3A+the+phone+being+reviewed+is+not+explicitly+mentioned+by+name&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[Error] SerpApi failed for 'but it is mentioned as having features similar to the galaxy a series and being an android smartphone. other products mentioned': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=but+it+is+mentioned+as+having+features+similar+to+the+galaxy+a+series+and+being+an+android+smartphone.+other+products+mentioned&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[Error] SerpApi failed for 'such as gemini live': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=such+as+gemini+live&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[Error] SerpApi failed for 'chat assist': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=chat+assist&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[Error] SerpApi failed for 'and portrait studio': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=and+portrait+studio&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[Error] SerpApi failed for 'appear to be software features or apps': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=appear+to+be+software+features+or+apps&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[Error] SerpApi failed for 'and xenos 2400e appears to be a chip or processor': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=and+xenos+2400e+appears+to+be+a+chip+or+processor&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[Error] SerpApi failed for 'but without more context': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=but+without+more+context&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[Error] SerpApi failed for 'it is difficult to determine if these are separate products.': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=it+is+difficult+to+determine+if+these+are+separate+products.&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[INFO] Product analysis completed: ['here is the list of explicitly mentioned products:\n\n* corning gorilla glass victus\n* galaxy a \n\nnote: the phone being reviewed is not explicitly mentioned by name', 'but it is mentioned as having features similar to the galaxy a series and being an android smartphone. other products mentioned', 'such as gemini live', 'chat assist', 'and portrait studio', 'appear to be software features or apps', 'and xenos 2400e appears to be a chip or processor', 'but without more context', 'it is difficult to determine if these are separate products.']
+[INFO] Cleaned up: 1758929360934_Video by not_tech_official.mp3
+[INFO] Finished processing 1758929360934, removed from active URLs
+[INFO] Starting download for: https://www.instagram.com/reels/DPDWBJjEWdO/
+[INFO] Video title: Video by freakyfoottv
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929383977_Video by freakyfoottv.mp3
+[download]   5.0% of   59.51KiB at  861.73KiB/s ETA 00:00  [download]  11.8% of   59.51KiB at    1.80MiB/s ETA 00:00[download]  25.2% of   59.51KiB at  532.81KiB/s ETA 00:00[download]  52.1% of   59.51KiB at  636.78KiB/s ETA 00:00[download] 100.0% of   59.51KiB at  749.91KiB/s ETA 00:00[download] 100% of   59.51KiB in 00:00:00 at 175.85KiB/s                                                         127.0.0.1 - - [27/Sep/2025 04:59:46] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:48] "GET /status/1758929386935 HTTP/1.1" 200 -
+[download]   0.2% of  565.44KiB at  656.18KiB/s ETA 00:00[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929383977_Video by freakyfoottv.mp3 (250290 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929383977_Video by freakyfoottv.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929383977_Video by freakyfoottv.mp3
+[INFO] Loading Whisper model...
+[INFO] Starting download for: https://www.instagram.com/reels/DO3Kz1eiVWv/
+[INFO] Transcribing audio file (250290 bytes)...
+[INFO] Transcription completed: 19 characters
+[INFO] Transcript preview: Let's go! Let's go!...
+[INFO] Transcription completed: Let's go! Let's go!...
+[INFO] Starting product analysis for: Video by freakyfoottv...
+[INFO] Product analysis completed: []
+[INFO] Cleaned up: 1758929383977_Video by freakyfoottv.mp3
+[INFO] Finished processing 1758929383977, removed from active URLs
+[INFO] Video title: Video by not_tech_official
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929386935_Video by not_tech_official.mp3
+[download]   0.5% of  565.44KiB at  765.66KiB/s ETA 00:00[download]   1.2% of  565.44KiB at  917.82KiB/s ETA 00:00[download]   2.7% of  565.44KiB at  399.35KiB/s ETA 00:01[download]   5.5% of  565.44KiB at  473.89KiB/s ETA 00:01[download]  11.1% of  565.44KiB at  612.63KiB/s ETA 00:00[download]  22.5% of  565.44KiB at  816.46KiB/s ETA 00:00[download]  45.1% of  565.44KiB at  974.13KiB/s ETA 00:00[download]  90.4% of  565.44KiB at    1.38MiB/s ETA 00:00[download] 100.0% of  565.44KiB at    1.43MiB/s ETA 00:00[download] 100% of  565.44KiB in 00:00:00 at 986.87KiB/s                                                         127.0.0.1 - - [27/Sep/2025 04:59:50] "GET /status/1758929386935 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:52] "GET /status/1758929386935 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:54] "GET /status/1758929386935 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:56] "GET /status/1758929386935 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 04:59:58] "GET /status/1758929386935 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:02] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:04] "POST /process_reel HTTP/1.1" 200 -
+[download]   1.7% of   59.51KiB at  481.99KiB/s ETA 00:00[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929386935_Video by not_tech_official.mp3 (1929743 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929386935_Video by not_tech_official.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929386935_Video by not_tech_official.mp3
+[INFO] Loading Whisper model...
+[INFO] Transcribing audio file (1929743 bytes)...
+[INFO] Transcription completed: 1591 characters
+[INFO] Transcript preview: Here's why you will end up buying this phone. See, I tell you the features, you guessed the price. First of all, this comes with almost flagship build quality. You get aluminum frames, the phone has a...
+[INFO] Transcription completed: Here's why you will end up buying this phone. See, I tell you the features, you guessed the price. F...
+[INFO] Starting product analysis for: Video by not_tech_official...
+[Error] SerpApi failed for 'gorilla glass': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=gorilla+glass&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[Error] SerpApi failed for 'xenos 2400e': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=xenos+2400e&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[Error] SerpApi failed for 'galaxy a': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=galaxy+a&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[INFO] Product analysis completed: ['gorilla glass', 'xenos 2400e', 'galaxy a']
+[INFO] Cleaned up: 1758929386935_Video by not_tech_official.mp3
+[INFO] Finished processing 1758929386935, removed from active URLs
+[INFO] Starting download for: https://www.instagram.com/reels/DPDWBJjEWdO/
+[INFO] Video title: Video by freakyfoottv
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929402977_Video by freakyfoottv.mp3
+[INFO] Starting download for: https://www.instagram.com/reels/DO5lerPCY_0/
+[download]   5.0% of   59.51KiB at  369.37KiB/s ETA 00:00[download]  11.8% of   59.51KiB at  554.05KiB/s ETA 00:00[download]  25.2% of   59.51KiB at  277.57KiB/s ETA 00:00[download]  52.1% of   59.51KiB at  446.06KiB/s ETA 00:00[download] 100.0% of   59.51KiB at  527.06KiB/s ETA 00:00[download] 100% of   59.51KiB in 00:00:01 at 44.00KiB/s                                                         127.0.0.1 - - [27/Sep/2025 05:00:06] "GET /status/1758929404934 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:07] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:09] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:09] "GET /status/1758929407936 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:11] "POST /process_reel HTTP/1.1" 200 -
+[download]   0.4% of  275.83KiB at  Unknown B/s ETA Unknown[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929402977_Video by freakyfoottv.mp3 (250290 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929402977_Video by freakyfoottv.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929402977_Video by freakyfoottv.mp3
+[INFO] Loading Whisper model...
+[INFO] Transcribing audio file (250290 bytes)...
+[INFO] Transcription completed: 19 characters
+[INFO] Transcript preview: Let's go! Let's go!...
+[INFO] Transcription completed: Let's go! Let's go!...
+[INFO] Starting product analysis for: Video by freakyfoottv...
+[INFO] Starting download for: https://www.instagram.com/reels/DPDc5y6EqIt/
+[INFO] Video title: Video by definable.ai
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929404934_Video by definable.ai.mp3
+[INFO] Product analysis completed: []
+[INFO] Cleaned up: 1758929402977_Video by freakyfoottv.mp3
+[INFO] Finished processing 1758929402977, removed from active URLs
+[INFO] Starting download for: https://www.instagram.com/reels/DOq0KPIjNRK/
+[INFO] Starting download for: https://www.instagram.com/reels/DPEJRbNgXSu/
+[INFO] Video title: Video by klassyfied7
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929407936_Video by klassyfied7.mp3
+[download]   1.1% of  275.83KiB at    1.23MiB/s ETA 00:00  [download]   2.5% of  275.83KiB at    2.47MiB/s ETA 00:00[download]   5.4% of  275.83KiB at  130.62KiB/s ETA 00:01[INFO] Video title: Video by tech_bazaar_mz
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929409935_Video by tech_bazaar_mz.mp3
+[download]  11.2% of  275.83KiB at  134.74KiB/s ETA 00:01127.0.0.1 - - [27/Sep/2025 05:00:13] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:13] "GET /status/1758929411940 HTTP/1.1" 200 -
+[download]  22.8% of  275.83KiB at  131.17KiB/s ETA 00:01[INFO] Starting download for: https://www.instagram.com/reels/DO8N3XxCRG-/
+[download]  46.0% of  275.83KiB at  144.60KiB/s ETA 00:01[download]  92.4% of  275.83KiB at  193.60KiB/s ETA 00:00[INFO] Video title: Video by cricket_editor_reels47
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929411940_Video by cricket_editor_reels47.mp3
+[download] 100.0% of  275.83KiB at  207.26KiB/s ETA 00:00[download] 100% of  275.83KiB in 00:00:02 at 98.09KiB/s                                                         [download]   0.5% of  183.59KiB at  Unknown B/s ETA Unknown[download]   1.6% of  183.59KiB at  Unknown B/s ETA Unknown[download]   3.8% of  183.59KiB at  Unknown B/s ETA Unknown[download]   8.2% of  183.59KiB at  537.11KiB/s ETA 00:00  [download]  16.9% of  183.59KiB at  680.42KiB/s ETA 00:00[download]  34.3% of  183.59KiB at  797.65KiB/s ETA 00:00[download]  69.2% of  183.59KiB at  876.95KiB/s ETA 00:00[download] 100.0% of  183.59KiB at  848.80KiB/s ETA 00:00[download] 100% of  183.59KiB in 00:00:00 at 284.21KiB/s                                                         [download]   0.4% of  252.11KiB at  324.59KiB/s ETA 00:00[download]   1.2% of  252.11KiB at  201.36KiB/s ETA 00:01[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929404934_Video by definable.ai.mp3 (833970 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929404934_Video by definable.ai.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929404934_Video by definable.ai.mp3
+[INFO] Loading Whisper model...
+[download]   2.8% of  252.11KiB at  447.22KiB/s ETA 00:00[download]   5.9% of  252.11KiB at  388.27KiB/s ETA 00:00[download]  12.3% of  252.11KiB at  428.87KiB/s ETA 00:00[download]  25.0% of  252.11KiB at  604.91KiB/s ETA 00:00[download]  50.4% of  252.11KiB at  818.63KiB/s ETA 00:00[download] 100.0% of  252.11KiB at  853.12KiB/s ETA 00:00[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929407936_Video by klassyfied7.mp3 (631469 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929407936_Video by klassyfied7.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929407936_Video by klassyfied7.mp3
+[INFO] Loading Whisper model...
+[download] 100% of  252.11KiB in 00:00:00 at 500.32KiB/s [INFO] Video title: Video by onlyvibes151
+                                                        [download]   0.7% of  142.46KiB at  457.34KiB/s ETA 00:00[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929413935_Video by onlyvibes151.mp3
+[INFO] Transcribing audio file (833970 bytes)...
+127.0.0.1 - - [27/Sep/2025 05:00:15] "GET /status/1758929413935 HTTP/1.1" 200 -
+[download]   2.1% of  142.46KiB at   92.11KiB/s ETA 00:01[download]   4.9% of  142.46KiB at   53.99KiB/s ETA 00:02[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929409935_Video by tech_bazaar_mz.mp3 (763753 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929409935_Video by tech_bazaar_mz.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929409935_Video by tech_bazaar_mz.mp3
+[INFO] Loading Whisper model...
+[download]  10.5% of  142.46KiB at   39.36KiB/s ETA 00:03[INFO] Transcribing audio file (631469 bytes)...
+[download]  21.8% of  142.46KiB at   79.42KiB/s ETA 00:01[download]  44.2% of  142.46KiB at  133.54KiB/s ETA 00:00[download]  89.2% of  142.46KiB at  217.65KiB/s ETA 00:00[download] 100.0% of  142.46KiB at  238.01KiB/s ETA 00:00[download] 100% of  142.46KiB in 00:00:00 at 172.67KiB/s                                                         [download]   2.0% of   50.11KiB at  Unknown B/s ETA Unknown[INFO] Transcribing audio file (763753 bytes)...
+[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929411940_Video by cricket_editor_reels47.mp3 (495423 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929411940_Video by cricket_editor_reels47.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929411940_Video by cricket_editor_reels47.mp3
+[INFO] Loading Whisper model...
+[download]   6.0% of   50.11KiB at    1.05MiB/s ETA 00:00  [download]  14.0% of   50.11KiB at    2.15MiB/s ETA 00:00[download]  29.9% of   50.11KiB at  372.01KiB/s ETA 00:00[download]  61.9% of   50.11KiB at  695.76KiB/s ETA 00:00[download] 100.0% of   50.11KiB at  601.34KiB/s ETA 00:00[download] 100% of   50.11KiB in 00:00:00 at 190.80KiB/s                                                         127.0.0.1 - - [27/Sep/2025 05:00:17] "GET /status/1758929413935 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:19] "GET /status/1758929413935 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:25] "POST /process_reel HTTP/1.1" 200 -
+ERROR: [Instagram] DPCHsQWky4I: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+127.0.0.1 - - [27/Sep/2025 05:00:27] "GET /status/1758929425964 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:33] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:35] "GET /status/1758929433963 HTTP/1.1" 200 -
+[download]   1.8% of   55.88KiB at  399.53KiB/s ETA 00:00[INFO] Transcription completed: 17 characters
+[INFO] Transcript preview: converted forsake...
+[INFO] Transcription completed: converted forsake...
+[INFO] Starting product analysis for: Video by tech_bazaar_mz...
+[INFO] Transcription completed: 308 characters
+[INFO] Transcript preview: But again she got far out of the much buff range, which means she's from the other range. She grew up much better. This is right now. She's a danger. All in that is the queue up. We saw the other grou...
+[INFO] Transcription completed: But again she got far out of the much buff range, which means she's from the other range. She grew u...
+[INFO] Starting product analysis for: Video by klassyfied7...
+[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929413935_Video by onlyvibes151.mp3 (154369 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929413935_Video by onlyvibes151.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929413935_Video by onlyvibes151.mp3
+[INFO] Loading Whisper model...
+[INFO] Transcribing audio file (495423 bytes)...
+[INFO] Product analysis completed: []
+[INFO] Product analysis completed: []
+[INFO] Cleaned up: 1758929409935_Video by tech_bazaar_mz.mp3
+[INFO] Cleaned up: 1758929407936_Video by klassyfied7.mp3
+[INFO] Finished processing 1758929409935, removed from active URLs
+[INFO] Finished processing 1758929407936, removed from active URLs
+[INFO] Transcription completed: 535 characters
+[INFO] Transcript preview: So you bought a Kinesis Advantage keyboard. Amazing. You bought the Herman Miller chair. Amazing. Yet you still suck at coding. Why? It's absolutely simple. You didn't buy four monitors. That's why yo...
+[INFO] Transcription completed: So you bought a Kinesis Advantage keyboard. Amazing. You bought the Herman Miller chair. Amazing. Ye...
+[INFO] Starting product analysis for: Video by definable.ai...
+[INFO] Transcribing audio file (154369 bytes)...
+[INFO] Transcription completed: 0 characters
+[INFO] Transcript preview: ...
+[INFO] Transcription completed: ...
+[INFO] Starting product analysis for: Video by onlyvibes151...
+[INFO] Transcription completed: 253 characters
+[INFO] Transcript preview: There's not a lot of opportunities. I've got created in these 40 know-vers. Yeah! The thing Yampa called dead balls straight away, but it was a late call from the batsman. Yeah! Well, a smart one Trav...
+[INFO] Transcription completed: There's not a lot of opportunities. I've got created in these 40 know-vers. Yeah! The thing Yampa ca...
+[INFO] Starting product analysis for: Video by cricket_editor_reels47...
+[INFO] Product analysis completed: []
+[INFO] Cleaned up: 1758929413935_Video by onlyvibes151.mp3
+[INFO] Finished processing 1758929413935, removed from active URLs
+[INFO] Product analysis completed: []
+[INFO] Cleaned up: 1758929411940_Video by cricket_editor_reels47.mp3
+[INFO] Finished processing 1758929411940, removed from active URLs
+[Error] SerpApi failed for 'kinesis advantage keyboard': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=kinesis+advantage+keyboard&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[Error] SerpApi failed for 'herman miller chair': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=herman+miller+chair&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[INFO] Product analysis completed: ['kinesis advantage keyboard', 'herman miller chair']
+[INFO] Cleaned up: 1758929404934_Video by definable.ai.mp3
+[INFO] Finished processing 1758929404934, removed from active URLs
+[INFO] Starting download for: https://www.instagram.com/reels/DPCHsQWky4I/
+[ERROR] Pipeline failed for 1758929425964: ERROR: [Instagram] DPCHsQWky4I: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Otherwise, if the post is accessible in browser without being logged-in, please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+[INFO] Finished processing 1758929425964, removed from active URLs
+[INFO] Starting download for: https://www.instagram.com/reels/DPBghkhkQyv/
+[INFO] Video title: Video by gamesensetamil
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929433963_Video by gamesensetamil.mp3
+[download]   5.4% of   55.88KiB at  494.79KiB/s ETA 00:00[download]  12.5% of   55.88KiB at  707.58KiB/s ETA 00:00[download]  26.8% of   55.88KiB at  397.50KiB/s ETA 00:00[download]  55.5% of   55.88KiB at  490.49KiB/s ETA 00:00[download] 100.0% of   55.88KiB at  697.41KiB/s ETA 00:00[download] 100% of   55.88KiB in 00:00:00 at 198.58KiB/s                                                         127.0.0.1 - - [27/Sep/2025 05:00:37] "GET /status/1758929433963 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:39] "GET /status/1758929433963 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:43] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:45] "GET /status/1758929443966 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:47] "GET /status/1758929443966 HTTP/1.1" 200 -
+[download]   0.2% of  446.57KiB at  Unknown B/s ETA Unknown[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929433963_Video by gamesensetamil.mp3 (201389 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929433963_Video by gamesensetamil.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929433963_Video by gamesensetamil.mp3
+[INFO] Loading Whisper model...
+[INFO] Transcribing audio file (201389 bytes)...
+[INFO] Transcription completed: 78 characters
+[INFO] Transcript preview: இப்போது உன்னை சரியாக புடிந்துகொண்டே நீ தப்பாரம். நீ என்னால் நீ தப்பான வந்தான்....
+[INFO] Transcription completed: இப்போது உன்னை சரியாக புடிந்துகொண்டே நீ தப்பாரம். நீ என்னால் நீ தப்பான வந்தான்....
+[INFO] Starting product analysis for: Video by gamesensetamil...
+[INFO] Product analysis completed: []
+[INFO] Cleaned up: 1758929433963_Video by gamesensetamil.mp3
+[INFO] Finished processing 1758929433963, removed from active URLs
+[INFO] Starting download for: https://www.instagram.com/reels/DPC4PzxAcJU/
+[INFO] Video title: Video by jameschugs
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929443966_Video by jameschugs.mp3
+[download]   0.7% of  446.57KiB at  850.02KiB/s ETA 00:00  [download]   1.6% of  446.57KiB at  615.28KiB/s ETA 00:00[download]   3.4% of  446.57KiB at  176.42KiB/s ETA 00:02[download]   6.9% of  446.57KiB at  154.89KiB/s ETA 00:02[download]  14.1% of  446.57KiB at  224.46KiB/s ETA 00:01[download]  28.4% of  446.57KiB at  358.32KiB/s ETA 00:00[download]  57.1% of  446.57KiB at  539.26KiB/s ETA 00:00[download] 100.0% of  446.57KiB at  707.08KiB/s ETA 00:00[download] 100% of  446.57KiB in 00:00:02 at 200.76KiB/s                                                         127.0.0.1 - - [27/Sep/2025 05:00:49] "GET /status/1758929443966 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:51] "GET /status/1758929443966 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:00:53] "GET /status/1758929443966 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:01:13] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:01:15] "GET /status/1758929473437 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:01:17] "GET /status/1758929473437 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:01:19] "GET /status/1758929473437 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:01:21] "GET /status/1758929473437 HTTP/1.1" 200 -
+[download]   0.2% of  446.57KiB at  Unknown B/s ETA Unknown[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929443966_Video by jameschugs.mp3 (1730493 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929443966_Video by jameschugs.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929443966_Video by jameschugs.mp3
+[INFO] Loading Whisper model...
+[INFO] Transcribing audio file (1730493 bytes)...
+[INFO] Transcription completed: 803 characters
+[INFO] Transcript preview: He is scared to drink Pepsi and milk. Well, we got two bottles of Pepsi right here. We're gonna get these both forwarded. Forward in? We're both gonna get these poured in first. And then we're gonna t...
+[INFO] Transcription completed: He is scared to drink Pepsi and milk. Well, we got two bottles of Pepsi right here. We're gonna get ...
+[INFO] Starting product analysis for: Video by jameschugs...
+[Error] SerpApi failed for 'pepsi': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=pepsi&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[Error] SerpApi failed for 'milk': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=milk&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[INFO] Product analysis completed: ['pepsi', 'milk']
+[INFO] Cleaned up: 1758929443966_Video by jameschugs.mp3
+[INFO] Finished processing 1758929443966, removed from active URLs
+[INFO] Starting download for: https://www.instagram.com/reels/DPC4PzxAcJU/
+[INFO] Video title: Video by jameschugs
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929473437_Video by jameschugs.mp3
+[download]   0.7% of  446.57KiB at  Unknown B/s ETA Unknown[download]   1.6% of  446.57KiB at  Unknown B/s ETA Unknown[download]   3.4% of  446.57KiB at   44.58KiB/s ETA 00:09  [download]   6.9% of  446.57KiB at   58.05KiB/s ETA 00:07127.0.0.1 - - [27/Sep/2025 05:01:23] "GET /status/1758929473437 HTTP/1.1" 200 -
+[download]  14.1% of  446.57KiB at   78.79KiB/s ETA 00:04[download]  28.4% of  446.57KiB at  119.20KiB/s ETA 00:02[download]  57.1% of  446.57KiB at  130.73KiB/s ETA 00:01127.0.0.1 - - [27/Sep/2025 05:01:25] "GET /status/1758929473437 HTTP/1.1" 200 -
+[download]  89.5% of  446.57KiB at  150.42KiB/s ETA 00:00[download] 100.0% of  446.57KiB at  163.48KiB/s ETA 00:00[download] 100% of  446.57KiB in 00:00:03 at 129.04KiB/s                                                         127.0.0.1 - - [27/Sep/2025 05:01:27] "GET /status/1758929473437 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:01:29] "GET /status/1758929473437 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:01:31] "GET /status/1758929473437 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:01:45] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:01:46] "POST /process_reel HTTP/1.1" 200 -
+[download]   1.3% of   74.31KiB at   94.43KiB/s ETA 00:00[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929473437_Video by jameschugs.mp3 (1730493 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929473437_Video by jameschugs.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929473437_Video by jameschugs.mp3
+[INFO] Loading Whisper model...
+[INFO] Transcribing audio file (1730493 bytes)...
+[INFO] Transcription completed: 803 characters
+[INFO] Transcript preview: He is scared to drink Pepsi and milk. Well, we got two bottles of Pepsi right here. We're gonna get these both forwarded. Forward in? We're both gonna get these poured in first. And then we're gonna t...
+[INFO] Transcription completed: He is scared to drink Pepsi and milk. Well, we got two bottles of Pepsi right here. We're gonna get ...
+[INFO] Starting product analysis for: Video by jameschugs...
+[Error] SerpApi failed for 'pepsi': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=pepsi&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[Error] SerpApi failed for 'milk': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=milk&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[INFO] Product analysis completed: ['pepsi', 'milk']
+[INFO] Cleaned up: 1758929473437_Video by jameschugs.mp3
+[INFO] Finished processing 1758929473437, removed from active URLs
+[INFO] Starting download for: https://www.instagram.com/reels/DPDkFnzku2f/
+[INFO] Starting download for: https://www.instagram.com/reels/DO7_S4hkmkF/
+[INFO] Video title: Video by veer_singh_bhati_884
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929505432_Video by veer_singh_bhati_884.mp3
+[INFO] Video title: Video by bhim.dhum_machaye
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929506405_Video by bhim.dhum_machaye.mp3
+[download]   4.0% of   74.31KiB at  231.84KiB/s ETA 00:00[download]   9.4% of   74.31KiB at  374.03KiB/s ETA 00:00[download]  20.2% of   74.31KiB at  408.82KiB/s ETA 00:00[download]  41.7% of   74.31KiB at  315.77KiB/s ETA 00:00[download]  84.8% of   74.31KiB at  399.68KiB/s ETA 00:00[download] 100.0% of   74.31KiB at  434.37KiB/s ETA 00:00[download] 100% of   74.31KiB in 00:00:00 at 188.55KiB/s                                                         127.0.0.1 - - [27/Sep/2025 05:01:48] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:01:48] "GET /status/1758929506405 HTTP/1.1" 200 -
+[download]   2.1% of   48.15KiB at  487.31KiB/s ETA 00:00[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929505432_Video by veer_singh_bhati_884.mp3 (282264 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929505432_Video by veer_singh_bhati_884.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929505432_Video by veer_singh_bhati_884.mp3
+[INFO] Loading Whisper model...
+[INFO] Starting download for: https://www.instagram.com/reels/DO8oRd4E8Se/
+[INFO] Transcribing audio file (282264 bytes)...
+[download]   6.2% of   48.15KiB at  716.65KiB/s ETA 00:00[download]  14.5% of   48.15KiB at    1.45MiB/s ETA 00:00[download]  31.2% of   48.15KiB at  292.99KiB/s ETA 00:00[download]  64.4% of   48.15KiB at  447.35KiB/s ETA 00:00[download] 100.0% of   48.15KiB at  525.86KiB/s ETA 00:00[download] 100% of   48.15KiB in 00:00:00 at 153.12KiB/s                                                         127.0.0.1 - - [27/Sep/2025 05:01:50] "POST /process_reel HTTP/1.1" 200 -
+[download]   0.6% of  179.46KiB at  Unknown B/s ETA Unknown[INFO] Transcription completed: 176 characters
+[INFO] Transcript preview: You got all the famous angles, Billets, and put it back in him. Ducks underneath the rainbow, and he'll go grab him! Come on, come on, come on! I'll get him in him, get him in!...
+[INFO] Transcription completed: You got all the famous angles, Billets, and put it back in him. Ducks underneath the rainbow, and he...
+[INFO] Starting product analysis for: Video by veer_singh_bhati_884...
+[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929506405_Video by bhim.dhum_machaye.mp3 (143084 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929506405_Video by bhim.dhum_machaye.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929506405_Video by bhim.dhum_machaye.mp3
+[INFO] Loading Whisper model...
+[INFO] Product analysis completed: []
+[INFO] Cleaned up: 1758929505432_Video by veer_singh_bhati_884.mp3
+[INFO] Finished processing 1758929505432, removed from active URLs
+[INFO] Video title: Video by fastesthumancalculator
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929508404_Video by fastesthumancalculator.mp3
+[INFO] Transcribing audio file (143084 bytes)...
+[INFO] Transcription completed: 0 characters
+[INFO] Transcript preview: ...
+[INFO] Transcription completed: ...
+[INFO] Starting product analysis for: Video by bhim.dhum_machaye...
+[INFO] Product analysis completed: []
+[INFO] Cleaned up: 1758929506405_Video by bhim.dhum_machaye.mp3
+[INFO] Finished processing 1758929506405, removed from active URLs
+[INFO] Starting download for: https://www.instagram.com/reels/DOzzZdUkQmz/
+[download]   1.7% of  179.46KiB at  Unknown B/s ETA Unknown[download]   3.9% of  179.46KiB at    2.34MiB/s ETA 00:00  [download]   8.4% of  179.46KiB at  449.23KiB/s ETA 00:00[download]  17.3% of  179.46KiB at  593.20KiB/s ETA 00:00[download]  35.1% of  179.46KiB at  557.50KiB/s ETA 00:00[download]  70.8% of  179.46KiB at  771.03KiB/s ETA 00:00[download] 100.0% of  179.46KiB at  873.47KiB/s ETA 00:00[download] 100% of  179.46KiB in 00:00:00 at 525.87KiB/s                                                         127.0.0.1 - - [27/Sep/2025 05:01:51] "POST /process_reel HTTP/1.1" 200 -
+[download]   0.7% of  140.71KiB at  Unknown B/s ETA Unknown[INFO] Video title: Video by mic_madan_its_me
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929510404_Video by mic_madan_its_me.mp3
+[INFO] Starting download for: https://www.instagram.com/reels/DMo9sr-xmT7/
+[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929508404_Video by fastesthumancalculator.mp3 (492915 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929508404_Video by fastesthumancalculator.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929508404_Video by fastesthumancalculator.mp3
+[INFO] Loading Whisper model...
+[INFO] Transcribing audio file (492915 bytes)...
+[INFO] Transcription completed: 153 characters
+[INFO] Transcript preview: 852 plus 626 That would be easy 1478 Okay This is what I was going to tell ya 965 Divided by 67 14.4023 What the fuck He would be a tad of a lap Shit say...
+[INFO] Transcription completed: 852 plus 626 That would be easy 1478 Okay This is what I was going to tell ya 965 Divided by 67 14.4...
+[INFO] Starting product analysis for: Video by fastesthumancalculator...
+[INFO] Video title: Video by art_anish
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929511404_Video by art_anish.mp3
+[download]   2.1% of  140.71KiB at  Unknown B/s ETA Unknown[download]   5.0% of  140.71KiB at  337.89KiB/s ETA 00:00  [download]  10.7% of  140.71KiB at  408.20KiB/s ETA 00:00[download]  22.0% of  140.71KiB at  506.47KiB/s ETA 00:00[download]  44.8% of  140.71KiB at  653.67KiB/s ETA 00:00[download]  90.3% of  140.71KiB at  878.66KiB/s ETA 00:00[download] 100.0% of  140.71KiB at  883.86KiB/s ETA 00:00[download] 100% of  140.71KiB in 00:00:00 at 235.12KiB/s                                                         127.0.0.1 - - [27/Sep/2025 05:01:53] "GET /status/1758929511404 HTTP/1.1" 200 -
+[download]   1.6% of   63.22KiB at  326.79KiB/s ETA 00:00[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929510404_Video by mic_madan_its_me.mp3 (566894 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929510404_Video by mic_madan_its_me.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929510404_Video by mic_madan_its_me.mp3
+[INFO] Loading Whisper model...
+[INFO] Transcribing audio file (566894 bytes)...
+[Error] SerpApi failed for 'there are no products explicitly mentioned in the provided transcript. therefore': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=there+are+no+products+explicitly+mentioned+in+the+provided+transcript.+therefore&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[download]   4.7% of   63.22KiB at  847.28KiB/s ETA 00:00[download]  11.1% of   63.22KiB at    1.08MiB/s ETA 00:00[download]  23.7% of   63.22KiB at  378.07KiB/s ETA 00:00[download]  49.0% of   63.22KiB at  489.37KiB/s ETA 00:00[download]  99.7% of   63.22KiB at  472.54KiB/s ETA 00:00[download] 100.0% of   63.22KiB at  472.94KiB/s ETA 00:00[download] 100% of   63.22KiB in 00:00:00 at 201.18KiB/s                                                         127.0.0.1 - - [27/Sep/2025 05:01:55] "GET /status/1758929511404 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:01:57] "GET /status/1758929511404 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:02:13] "POST /process_reel HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:02:15] "GET /status/1758929533438 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:02:17] "GET /status/1758929533438 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:02:19] "GET /status/1758929533438 HTTP/1.1" 200 -
+[download]   0.2% of  503.03KiB at  128.45KiB/s ETA 00:03[INFO] Audio file created successfully: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929511404_Video by art_anish.mp3 (205778 bytes)
+[INFO] Audio downloaded: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929511404_Video by art_anish.mp3
+[INFO] Starting transcription of: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929511404_Video by art_anish.mp3
+[INFO] Loading Whisper model...
+[Error] SerpApi failed for 'the python list of products is:
+
+```python
+products = 
+```': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=the+python+list+of+products+is%3A%0A%0A%60%60%60python%0Aproducts+%3D+%0A%60%60%60&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[INFO] Product analysis completed: ['there are no products explicitly mentioned in the provided transcript. therefore', 'the python list of products is:\n\n```python\nproducts = \n```']
+[INFO] Cleaned up: 1758929508404_Video by fastesthumancalculator.mp3
+[INFO] Finished processing 1758929508404, removed from active URLs
+[INFO] Transcribing audio file (205778 bytes)...
+[INFO] Transcription completed: 3 characters
+[INFO] Transcript preview: the...
+[INFO] Transcription completed: the...
+[INFO] Starting product analysis for: Video by art_anish...
+[INFO] Product analysis completed: []
+[INFO] Cleaned up: 1758929511404_Video by art_anish.mp3
+[INFO] Finished processing 1758929511404, removed from active URLs
+[INFO] Transcription completed: 59 characters
+[INFO] Transcript preview: பிகரி உங்களுக்குப்பிட்பு பிறப்பாருதுவிடு சொன்னாஹி என்னையில்...
+[INFO] Transcription completed: பிகரி உங்களுக்குப்பிட்பு பிறப்பாருதுவிடு சொன்னாஹி என்னையில்...
+[INFO] Starting product analysis for: Video by mic_madan_its_me...
+[Error] SerpApi failed for 'none': 429 Client Error: Too Many Requests for url: https://serpapi.com/search?engine=google_shopping&q=none&gl=in&hl=en&api_key=ff8c23367a939e7085e757058c1148de83e80955ee71b20e076d3ea009ea5816
+[INFO] Product analysis completed: ['none']
+[INFO] Cleaned up: 1758929510404_Video by mic_madan_its_me.mp3
+[INFO] Finished processing 1758929510404, removed from active URLs
+[INFO] Starting download for: https://www.instagram.com/reel/DPEFgemEaan/
+[INFO] Video title: Video by techwiser
+[INFO] Audio will be saved to: /home/srutan/NEWFOLDERRRR/Aiden/temp_downloads/1758929533438_Video by techwiser.mp3
+[download]   0.6% of  503.03KiB at  259.25KiB/s ETA 00:01[download]   1.4% of  503.03KiB at  590.43KiB/s ETA 00:00[download]   3.0% of  503.03KiB at  223.58KiB/s ETA 00:02[download]   6.2% of  503.03KiB at  410.85KiB/s ETA 00:01[download]  12.5% of  503.03KiB at  423.33KiB/s ETA 00:01[download]  25.2% of  503.03KiB at  446.67KiB/s ETA 00:00[download]  50.7% of  503.03KiB at  600.03KiB/s ETA 00:00[download] 100.0% of  503.03KiB at  843.55KiB/s ETA 00:00[download] 100% of  503.03KiB in 00:00:00 at 624.22KiB/s                                                         127.0.0.1 - - [27/Sep/2025 05:02:21] "GET /status/1758929533438 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:02:23] "GET /status/1758929533438 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Sep/2025 05:02:25] "GET /status/1758929533438 HTTP/1.1" 200 -

@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Instagram Product Detector",
+  "version": "2.0",
+  "description": "Automatically detects products in Instagram reels and shows prices, reviews, and purchase links.",
+  "permissions": ["scripting", "activeTab", "storage"],
+  "host_permissions": [
+    "*://*.instagram.com/*",
+    "http://127.0.0.1:5000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Toggle Reel Audio Sidebar"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.instagram.com/*"],
+      "js": ["content_script.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["sidebar.html", "sidebar.css", "sidebar.js"],
+      "matches": ["*://*.instagram.com/*"]
+    }
+  ]
+}
